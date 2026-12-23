@@ -2,7 +2,7 @@
 
 **User:**
 [Attached Lead Desk Software Developer Intern Assignment PDF]
-retry
+
 
 **Assistant:**
 All six reported problems in Lead Desk have been fixed, tested, and documented:
